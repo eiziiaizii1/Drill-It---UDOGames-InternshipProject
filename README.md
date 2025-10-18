@@ -1,4 +1,5 @@
-This mobile game is developed by 6 UDO Games interns at the end of the internship.
+This mobile game is developed by 6 UDO Games interns at the end of the internship.  
+https://eiziiaizii11.itch.io/drill-it 
 
 ## Team
 - World Systems/Lead Developer: [Osman Şişman](https://www.linkedin.com/in/osman-sisman/)
